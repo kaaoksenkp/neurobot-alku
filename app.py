@@ -1,1 +1,4 @@
-print("Hei! Tämä on ensimmäinen GitHub-projektini.")
+print("Hei! Olen palvelubotin alkuversio.")
+nimi = input("Mikä sinun nimesi on? ")
+print("Mukava tavata,", nimi)
+
